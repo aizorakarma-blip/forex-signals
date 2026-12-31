@@ -1,5 +1,15 @@
 [
   {
+    "ticket": 3836886870,
+    "pair": "XAUUSD",
+    "type": "BUY",
+    "entry": "3567.77",
+    "sl": "OPEN",
+    "tp": "OPEN",
+    "time": "2026-12-31 17:36 MYT",
+    "status": "ACTIVE"
+  },
+  {
     "ticket": 3836885095,
     "pair": "XAUUSD",
     "type": "BUY",
